@@ -1,0 +1,301 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2681.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px 'Helvetica Neue'; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px 'Helvetica Neue'; -webkit-text-stroke: #000000; min-height: 18.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;California Prop 22 Calculator (DoorDash)&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="Estimate your DoorDash Prop 22 weekly guaranteed minimum, top‑up adjustment, and healthcare stipend eligibility in California." /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;link rel="canonical" href="https://example.com/prop22-doordash" /&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;!-- Open Graph --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta property="og:title" content="California Prop 22 Calculator (DoorDash)" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta property="og:description" content="Estimate your weekly Prop 22 guarantee, top‑up adjustment, and healthcare stipend eligibility." /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta property="og:type" content="website" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta property="og:url" content="https://example.com/prop22-doordash" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;!-- You can add an og:image later if you host one --&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;!-- Twitter --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="twitter:card" content="summary" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="twitter:title" content="California Prop 22 Calculator (DoorDash)" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="twitter:description" content="Estimate your Prop 22 guarantee, top‑up, and healthcare eligibility in CA." /&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>:root { --bg:#0f172a; --card:#111827; --text:#e5e7eb; --muted:#9ca3af; --accent:#22c55e; --border:#1f2937; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>* { box-sizing: border-box; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>body { margin:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.wrap { max-width: 860px; margin: 24px auto; padding: 16px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>h1 { font-size: 1.6rem; margin: 0 0 6px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.sub { color: var(--muted); margin: 0 0 14px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>label { font-size: 0.9rem; color: var(--text); display:block; margin-bottom:6px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>input { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #374151; background: #0b1220; color: var(--text); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.row { display:flex; flex-wrap: wrap; gap:12px; align-items:center; margin-top: 12px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.hint { font-size: 0.8rem; color: var(--muted); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.switch { display: inline-flex; align-items: center; gap: 8px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>button { background: var(--accent); color: #052e16; border: none; padding: 12px 16px; border-radius: 10px; font-weight: 600; cursor: pointer; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>button.secondary { background: #0b1220; color: var(--text); border: 1px solid var(--border); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>button:disabled { opacity: .7; cursor: not-allowed; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.results { margin-top: 18px; display:grid; gap:10px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.pill { background:#0b1220; border:1px solid var(--border); border-radius: 10px; padding:12px; display:flex; justify-content:space-between; align-items:center; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.pill .k { color: var(--muted); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.pill .v { font-weight:700; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.foot { margin-top: 16px; font-size: 0.8rem; color: var(--muted); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>a { color:#60a5fa; text-decoration:none; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.toolbar { display:flex; gap:8px; flex-wrap: wrap; margin-top: 8px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background:#111827; border:1px solid var(--border); color:var(--text); padding:10px 14px; border-radius:8px; font-size:0.9rem; opacity:0; pointer-events:none; transition: opacity .2s ease; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.toast.show { opacity:1; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;div class="wrap"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h1&gt;California Prop 22 Calculator (DoorDash)&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p class="sub"&gt;Enter engaged time and miles only (from accept to complete). Exclude tips from “Base earnings.” Share your inputs with a single link.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="grid"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;label for="minWage"&gt;Local minimum wage ($/hour)&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;input id="minWage" type="number" step="0.01" min="0" value="16.00" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="hint"&gt;Use your city’s current minimum wage. Default is statewide $16.00.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;label for="perMile"&gt;Prop 22 per‑mile rate ($/mile)&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;input id="perMile" type="number" step="0.01" min="0" value="0.36" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="hint"&gt;Set annually by CA Treasurer (2025: $0.36/mile).&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;label for="engagedHours"&gt;Engaged time this week (hours)&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;input id="engagedHours" type="number" step="0.01" min="0" value="10" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;label for="engagedMiles"&gt;Engaged miles this week (miles)&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;input id="engagedMiles" type="number" step="0.1" min="0" value="120" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="hint"&gt;Miles during the engaged time window only.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;label for="baseEarnings"&gt;Eligible base earnings ($)&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;input id="baseEarnings" type="number" step="0.01" min="0" value="230.00" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="hint"&gt;Exclude tips; include DoorDash base pay + promos/bonuses that count toward guarantee.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;label for="tips"&gt;Tips ($)&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;input id="tips" type="number" step="0.01" min="0" value="75.00" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="hint"&gt;Tips don’t count toward the guarantee but are paid 100% to you.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="row"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;label class="switch"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;input id="nonVehicle" type="checkbox" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span&gt;On foot/bicycle (no per‑mile component)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/label&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="toolbar"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button id="calcBtn"&gt;Calculate&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button id="shareBtn" class="secondary"&gt;Share link&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button id="resetBtn" class="secondary"&gt;Reset&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="results" id="results" style="display:none;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="pill"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="k"&gt;Prop 22 guaranteed minimum&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="v" id="guaranteeOut"&gt;$0.00&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="pill"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="k"&gt;Eligible base earnings (excl. tips)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="v" id="baseOut"&gt;$0.00&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="pill"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="k"&gt;Prop 22 top‑up adjustment&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="v" id="topupOut"&gt;$0.00&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="pill"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="k"&gt;Tips (paid 100% to you)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="v" id="tipsOut"&gt;$0.00&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="pill"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="k"&gt;Total take‑home (base + top‑up + tips)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="v" id="takehomeOut"&gt;$0.00&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="pill"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="k"&gt;Effective $/engaged hr (incl. tips &amp; top‑up)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="v" id="effRateOut"&gt;$0.00/hr&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="pill"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="k"&gt;Healthcare stipend eligibility (this quarter)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="v" id="healthOut"&gt;N/A&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="foot"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;Assumptions: Guarantee = 1.2 × local minimum wage × engaged hours + per‑mile × engaged miles (or miles ignored for bike/on‑foot). Tips excluded from the guarantee and paid 100% to you. Weekly adjustments top you up if eligible base is below the guarantee.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:6px;"&gt;References: Per‑mile rate (2025: $0.36) from the California State Treasurer’s Office: &lt;a href="https://www.treasurer.ca.gov/prop-22.asp" target="_blank" rel="noopener"&gt;treasurer.ca.gov/prop-22.asp&lt;/a&gt;. Prop 22 guarantee structure, engaged time definition, and tips exclusion: &lt;a href="https://www.ridesharingdriver.com/california-prop22-earnings/" target="_blank" rel="noopener"&gt;RidesharingDriver.com&lt;/a&gt;.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;div id="toast" class="toast"&gt;Link copied&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function fmt(n) { return n.toLocaleString(undefined, { style: 'currency', currency: 'USD' }); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function calc() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const minWage = parseFloat(document.getElementById('minWage').value) || 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const perMile = parseFloat(document.getElementById('perMile').value) || 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const engagedHours = parseFloat(document.getElementById('engagedHours').value) || 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const engagedMiles = parseFloat(document.getElementById('engagedMiles').value) || 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const baseEarnings = parseFloat(document.getElementById('baseEarnings').value) || 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const tips = parseFloat(document.getElementById('tips').value) || 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const nonVehicle = document.getElementById('nonVehicle').checked;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const wageComponent = 1.2 * minWage * engagedHours;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const mileComponent = nonVehicle ? 0 : perMile * engagedMiles;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const guarantee = wageComponent + mileComponent;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const topUp = Math.max(0, guarantee - baseEarnings);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const takeHome = baseEarnings + topUp + tips;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const effRate = engagedHours &gt; 0 ? takeHome / engagedHours : 0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('guaranteeOut').textContent = fmt(guarantee);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('baseOut').textContent = fmt(baseEarnings);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('topupOut').textContent = fmt(topUp);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('tipsOut').textContent = fmt(tips);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('takehomeOut').textContent = fmt(takeHome);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('effRateOut').textContent = (effRate || 0).toLocaleString(undefined, { style: 'currency', currency: 'USD' }) + '/hr';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// Healthcare stipend eligibility (Prop 22): 15–25 engaged hrs/wk = partial; 25+ = full (single app only).</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>let healthMsg = 'Not eligible (avg engaged &lt; 15 hrs/wk with one app)';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (engagedHours &gt;= 25) healthMsg = 'Eligible: Full healthcare stipend (82% of average premium)';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>else if (engagedHours &gt;= 15) healthMsg = 'Eligible: Partial healthcare stipend (41% of average premium)';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('healthOut').textContent = healthMsg;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('results').style.display = 'grid';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function getParams() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const params = new URLSearchParams(window.location.search);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>minWage: params.get('mw'),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>perMile: params.get('pm'),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>engagedHours: params.get('eh'),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>engagedMiles: params.get('em'),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>baseEarnings: params.get('be'),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>tips: params.get('t'),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>nonVehicle: params.get('nv')</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>};</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function setFromParams() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const p = getParams();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (p.minWage) document.getElementById('minWage').value = p.minWage;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (p.perMile) document.getElementById('perMile').value = p.perMile;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (p.engagedHours) document.getElementById('engagedHours').value = p.engagedHours;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (p.engagedMiles) document.getElementById('engagedMiles').value = p.engagedMiles;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (p.baseEarnings) document.getElementById('baseEarnings').value = p.baseEarnings;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (p.tips) document.getElementById('tips').value = p.tips;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (p.nonVehicle) document.getElementById('nonVehicle').checked = p.nonVehicle === '1';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// If any params exist, auto-calc</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if ([p.minWage,p.perMile,p.engagedHours,p.engagedMiles,p.baseEarnings,p.tips,p.nonVehicle].some(Boolean)) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>calc();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function buildShareUrl() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const params = new URLSearchParams();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const mw = document.getElementById('minWage').value || '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const pm = document.getElementById('perMile').value || '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const eh = document.getElementById('engagedHours').value || '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const em = document.getElementById('engagedMiles').value || '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const be = document.getElementById('baseEarnings').value || '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const t = document.getElementById('tips').value || '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const nv = document.getElementById('nonVehicle').checked ? '1' : '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (mw) params.set('mw', mw);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (pm) params.set('pm', pm);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (eh) params.set('eh', eh);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (em) params.set('em', em);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (be) params.set('be', be);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (t) params.set('t', t);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (nv) params.set('nv', nv);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const base = window.location.origin + window.location.pathname;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const q = params.toString();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return q ? `${base}?${q}` : base;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function showToast(msg) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const el = document.getElementById('toast');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>el.textContent = msg;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>el.classList.add('show');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>setTimeout(() =&gt; el.classList.remove('show'), 1500);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function resetForm() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('minWage').value = '16.00';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('perMile').value = '0.36';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('engagedHours').value = '10';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('engagedMiles').value = '120';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('baseEarnings').value = '230.00';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('tips').value = '75.00';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('nonVehicle').checked = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('results').style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const base = window.location.origin + window.location.pathname;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (window.history &amp;&amp; window.history.replaceState) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>window.history.replaceState({}, '', base);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.getElementById('calcBtn').addEventListener('click', calc);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.getElementById('shareBtn').addEventListener('click', async () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const url = buildShareUrl();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>try {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>if (navigator.share) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>await navigator.share({ title: 'Prop 22 Calculator', text: 'My Prop 22 inputs for DoorDash (CA):', url });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>} else if (navigator.clipboard &amp;&amp; window.isSecureContext) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>await navigator.clipboard.writeText(url);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>showToast('Link copied');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>// Fallback: temp input</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>const ta = document.createElement('textarea');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>ta.value = url;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>document.body.appendChild(ta);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>ta.select();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>document.execCommand('copy');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>document.body.removeChild(ta);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>showToast('Link copied');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} catch (e) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>console.warn('Share cancelled or failed', e);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.getElementById('resetBtn').addEventListener('click', resetForm);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// Prefill from URL on load</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>setFromParams();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
